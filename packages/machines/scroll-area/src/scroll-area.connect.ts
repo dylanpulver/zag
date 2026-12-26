@@ -56,6 +56,7 @@ export function connect<T extends PropTypes>(
         id: dom.getRootId(scope),
         dir: prop("dir"),
         role: "presentation",
+        "data-hover": dataAttr(hovering),
         "data-overflow-x": dataAttr(!hiddenState.scrollbarXHidden),
         "data-overflow-y": dataAttr(!hiddenState.scrollbarYHidden),
         onPointerEnter(event) {
@@ -178,6 +179,7 @@ export function connect<T extends PropTypes>(
         ...parts.thumb.attrs,
         "data-ownedby": dom.getRootId(scope),
         "data-orientation": orientation,
+        "data-scrolling": dataAttr(context.get(orientation === "horizontal" ? "scrollingX" : "scrollingY")),
         "data-hover": dataAttr(hovering),
         "data-dragging": dataAttr(draggingOrientation === orientation),
         onPointerDown(event) {
