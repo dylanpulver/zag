@@ -56,7 +56,6 @@ export function connect<T extends PropTypes>(
         id: dom.getRootId(scope),
         dir: prop("dir"),
         role: "presentation",
-        "data-hover": dataAttr(hovering),
         "data-overflow-x": dataAttr(!hiddenState.scrollbarXHidden),
         "data-overflow-y": dataAttr(!hiddenState.scrollbarYHidden),
         onPointerEnter(event) {
